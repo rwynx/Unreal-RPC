@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Discord - Unreal RPC",
+	"Description": "Native Discord Rich Presence integration for Unreal Editor (UE 5.9+) with zero external SDK or DLL dependencies.",
+	"Category": "Editor",
+	"CreatedBy": "Rwyn",
+	"CreatedByURL": "https://rwyn.app",
+	"DocsURL": "https://github.com/rwynx/Unreal-RPC#readme",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/rwynx/Unreal-RPC/issues",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "UnrealEditorRPC",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}

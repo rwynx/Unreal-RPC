@@ -1,0 +1,23 @@
+# UE build & temporary artifacts
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+HostProject/
+Packaged/
+
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+
+.DS_Store
+Thumbs.db
